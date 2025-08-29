@@ -1,0 +1,18 @@
+.button {
+  padding: 20px 40px;
+  align-self: center;
+  background-color: #ef4299;
+  color: #ffffff;
+  border: 1px transparent solid;
+  border-radius: 12px;
+  font-size: 20px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  transition: all 0.4s ease-out;
+}
+
+.button:hover,
+.button:focus {
+  transform: scale(1.05);
+  background-color: #c63d82;
+}
